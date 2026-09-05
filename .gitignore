@@ -1,0 +1,32 @@
+# 虚拟环境
+venv/
+
+# PyCharm IDE配置
+.idea/
+
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# pytest缓存
+.pytest_cache/
+
+# 所有日志文件
+*.log
+
+# 导出的结果、报告txt文件
+*_result.txt
+report.txt
+power_status.txt
+sel_result.txt
+bmc_tool_log.txt
+bmc_ping_result.txt
+
+# 本地IP清单（敏感内网IP）
+ip_*.txt
+
+# Windows垃圾文件
+Thumbs.db
+.DS_Store
